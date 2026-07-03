@@ -1,0 +1,3 @@
+# SEED FILES — copied from ~/.hermes/scripts/warouter (io/Ghina hack).
+# TODO T1: generalize both to read ../router.yaml (lane param via LANE env),
+# then write install.sh (launchd unit generator per lane).
