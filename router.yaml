@@ -1,0 +1,53 @@
+bridge_url: http://127.0.0.1:3001
+hermes_bin: /Users/eliserver/.local/bin/hermes
+auth_token: "6f8c9d3e2a1b5f7c4a0e6d9b2c3f5a1e"
+lanes:
+  adiyat:
+    profile: io
+    senders:
+    - '6289529186064'
+  elinna:
+    profile: io
+    senders:
+    - '6282299619191'
+  ghina:
+    profile: io
+    senders:
+    - '6287751307448'
+  meisya:
+    profile: io
+    senders:
+    - '6283140818741'
+  natasya:
+    profile: io
+    senders:
+    - '6282177100762'
+  rayhan:
+    profile: io
+    senders:
+    - '6281225926565'
+  tika:
+    profile: io
+    senders:
+    - '6289673267671'
+  vallen:
+    profile: io
+    senders:
+    - '6281226138292'
+  hani:
+    profile: io
+    senders:
+    - '6281393278399'
+  hana:
+    profile: io
+    senders:
+    - '6281393278379'
+  selena:
+    profile: io
+    senders:
+    - '6282234747191'
+  hendy:
+    profile: io
+    senders:
+    - '6282180637385'
+log_dir: /Users/eliserver/.hermes/logs
