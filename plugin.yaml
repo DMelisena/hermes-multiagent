@@ -1,0 +1,12 @@
+name: wa-multiagent
+version: 1.0.0
+kind: standalone
+description: >-
+  Routes inbound WhatsApp senders to per-profile Hermes agents via the
+  pre_gateway_dispatch hook. When a sender's bare phone number matches a lane
+  in router.yaml, the message is intercepted, the matching profile is run as a
+  one-shot subprocess, and the reply is sent back through the WhatsApp bridge.
+  No bridge.js patching and no per-lane pollers — the hook owns routing.
+author: shiro
+provides_hooks:
+  - pre_gateway_dispatch
